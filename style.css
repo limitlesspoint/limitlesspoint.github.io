@@ -342,13 +342,13 @@ a:hover {
 /* True Full Moon layer expands radially from the Moon's exact center when the illusion breaks */
 .hero-img-true {
   z-index: 1;
-  clip-path: circle(0px at var(--mx, 66%) var(--my, 24%));
+  clip-path: circle(0px at var(--mx, 69%) var(--my, 26%));
   transition: clip-path 1.15s cubic-bezier(0.22, 1, 0.36, 1);
   will-change: clip-path;
 }
 
 :root[data-moon="true"] .hero-img-true {
-  clip-path: circle(155vmax at var(--mx, 66%) var(--my, 24%));
+  clip-path: circle(155vmax at var(--mx, 69%) var(--my, 26%));
 }
 
 .hero-canvas {

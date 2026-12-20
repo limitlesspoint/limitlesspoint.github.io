@@ -585,9 +585,9 @@
   var railMoonBtn = document.getElementById('rail-moon-toggle');
   var pondTrigger = document.getElementById('pond-trigger');
 
-  // Exact measured coordinates on assets/imperishable-hero.jpg & fake-moon-hero.jpg
-  var MOON_U = 0.6622, MOON_V = 0.2374, MOON_RW = 0.0714;
-  var LANTERN_U = 0.7198, LANTERN_V = 0.6463;
+  // Exact measured coordinates on lineless morotai imperishable-hero.jpg & fake-moon-hero.jpg
+  var MOON_U = 0.6886, MOON_V = 0.2599, MOON_RW = 0.0621;
+  var LANTERN_U = 0.7908, LANTERN_V = 0.7668;
 
   // Kaguya's Five-Colored Hourai Jewels (sapphire, jade, imperial gold, rose-crimson, moon-ivory)
   var HOURAI_COLORS = [
